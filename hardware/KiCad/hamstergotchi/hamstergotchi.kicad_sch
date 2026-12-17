@@ -1782,7 +1782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
 			(at 187.325 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -1862,7 +1862,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 50.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1944,7 +1944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 189.23 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2172,7 +2172,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2254,7 +2254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 190.5 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2334,7 +2334,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 50.8 64.77 0)
 			(hide yes)
 			(show_name no)
